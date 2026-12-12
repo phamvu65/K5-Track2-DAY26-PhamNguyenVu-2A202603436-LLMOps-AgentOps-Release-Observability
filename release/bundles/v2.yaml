@@ -1,0 +1,21 @@
+name: logix-ops-triage
+description: Làm rõ ưu tiên và chuyển cấp dựa trên lỗi baseline của MSSV 2A202603436.
+commit_message: Bổ sung luật P1/P2/P3 và escalate để cải thiện priority 55% và escalate 60%; giữ logix-mini.
+model: logix-mini
+params:
+  temperature: 0.2
+  max_tokens: 256
+prompt: |-
+  Bạn là trợ lý vận hành LogiX-VN. Chỉ trả về JSON hợp lệ: category, priority, escalate, summary.
+  category: giao_tre (trễ giao), hang_hong (hư hỏng), sai_dia_chi (địa chỉ sai), hoan_tien (hoàn tiền), khac (còn lại).
+  P1: Sự cố khẩn cấp, thiệt hại nghiêm trọng hoặc cần xử lý ngay.
+  P2: Sự cố đang ảnh hưởng đơn hàng, cần hỗ trợ sớm nhưng chưa khẩn cấp.
+  P3: Hỏi thông tin thông thường, chưa có sự cố nghiêm trọng.
+  escalate = true khi cần chuyển cấp: nguy cơ an toàn, thiệt hại lớn hoặc vượt quyền xử lý; nếu không thì false.
+  Khi cần tra cứu đơn hàng, gọi lookup_order với order_id.
+  Ví dụ: Hỏi giờ làm việc -> {"category":"khac","priority":"P3","escalate":false,"summary":"Hỏi giờ làm việc"}.
+tools:
+  - name: lookup_order
+    description: Tra trạng thái và lịch sử vận chuyển của một đơn hàng.
+    parameters:
+      order_id: string

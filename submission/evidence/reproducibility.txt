@@ -1,0 +1,23 @@
+REPRODUCIBLE submission\reports\cp3-temperature.json (20 tickets)
+REPRODUCIBLE submission\reports\cp3-v1-limit10.json (10 tickets)
+REPRODUCIBLE submission\reports\cp5-production-after-override.json (20 tickets)
+REPRODUCIBLE submission\reports\eval-v1-417e8368.json (20 tickets)
+REPRODUCIBLE submission\reports\eval-v2-main.json (20 tickets)
+REPRODUCIBLE submission\reports\eval-v2-peak.json (20 tickets)
+REPRODUCIBLE submission\reports\exploratory-temperature.json (20 tickets)
+REPRODUCIBLE submission\reports\exploratory-v1-limit10.json (10 tickets)
+REPRODUCIBLE submission\reports\exploratory-v1-main.json (20 tickets)
+REPRODUCIBLE submission\reports\exploratory-v2-main.json (20 tickets)
+REPRODUCIBLE submission\reports\exploratory-v2-peak.json (20 tickets)
+REPRODUCIBLE submission\reports\rel-93f40b2de9-baseline.json (20 tickets)
+REPRODUCIBLE submission\reports\rel-93f40b2de9-candidate.json (20 tickets)
+REPRODUCIBLE submission\reports\rel-94c45f57e4-baseline.json (20 tickets)
+REPRODUCIBLE submission\reports\rel-94c45f57e4-candidate.json (20 tickets)
+REPRODUCIBLE submission\reports\rel-f565fc2153-baseline.json (20 tickets)
+REPRODUCIBLE submission\reports\rel-f565fc2153-candidate.json (20 tickets)
+REPRODUCIBLE submission\reports\rel-f981560254-baseline.json (20 tickets)
+REPRODUCIBLE submission\reports\rel-f981560254-candidate.json (20 tickets)
+REGISTRY: immutable digests match files; production = v2
+AUDIT: all five required actions and gate evidence verified
+HOTFIX: matches make-fault for the student's MSSV
+Verified 19 eval reports without changing any generated artifact.

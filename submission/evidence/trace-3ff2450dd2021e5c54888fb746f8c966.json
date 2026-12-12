@@ -1,0 +1,419 @@
+{
+  "project_id": "cmxkgq99v0dcnad0k8whjl9re",
+  "trace_id": "3ff2450dd2021e5c54888fb746f8c966",
+  "observations": {
+    "data": [
+      {
+        "id": "69eca57b5ff568c7",
+        "traceId": "3ff2450dd2021e5c54888fb746f8c966",
+        "startTime": "2026-12-12T13:54:15.570000Z",
+        "endTime": "2026-12-12T13:54:18.589000Z",
+        "projectId": "cmxkgq99v0dcnad0k8whjl9re",
+        "parentObservationId": "dc566342b4909dfb",
+        "type": "GENERATION",
+        "isRootObservation": false,
+        "name": "call_llm",
+        "level": "DEFAULT",
+        "statusMessage": "",
+        "version": "",
+        "environment": "default",
+        "bookmarked": false,
+        "public": false,
+        "userId": "2A202603436",
+        "sessionId": "demo-session-2",
+        "input": "{\"model\":\"gemini-3.5-flash\",\"contents\":[{\"parts\":[{\"text\":\"hi\"}],\"role\":\"user\"},{\"parts\":[{\"function_call\":{\"id\":\"call_6983579511060265435\",\"args\":{},\"name\":\"say_hello\"},\"thought_signature\":\"Eu0DCuoDAVjVB3sy28q9R09rsYF5yfbLsOIJs35ManCD3mVrQFvukZME_fff3A6zhS7_fJnyqU34h_HZ_IJui5qOIlmXYURjLPdsXTq_eKbeLtLkyNwV_frlMTaBZdUJn1f1b3DZb-IDP8xLAzIdZAhKQZjeNf0bKYPkVA8HWiSqaZcpzZiu6MXngakkQggAHbOrtrwOn2OXyWmCZIIl_00lKgTM6jfu-pNGj7ZGdQhFTTO4UgkQ8kauriJvqHma2PwDX78LvzWBTzJLqIZ4tSy8_UVjbLLxhJmGvwnuO2TR8njsOWPzVdnX2k1q6bJIwMFzfh_C4FF_2DLFML1bZTOL5R8YABJf_smJSHz9SBSjCdQA-oh4tjYXdBQzF1_Y5Ld4C8LowNsaXXSrvUdvUNcVQjuo99hE94YOkL1YDlyPa1i_8i14D8BWO9OPT4gAZy9iQ1C8dvjsr2RO91h8L9N4ZnMmblK59KlYQAWkTbt92Pm9yfrUq0M5jS2OCXugXA0-JuAA__tPRvHYE-_pDz-_NvCNB6A2enVBtz9LQq7oJ43BpLIwMU9O_e6LpUFIEE36CH2wfimIiFB5Smz9BtfxCZnNIxUzYlCReeR_P1_tLVPoESgQqwWxXXtOFuvRH8GUQcchClLmVw6PiK49Tg==\"}],\"role\":\"model\"},{\"parts\":[{\"function_response\":{\"id\":\"call_6983579511060265435\",\"name\":\"say_hello\",\"response\":{\"greeting\":\"Hello Langfuse 👋\"}}}],\"role\":\"user\"}],\"config\":{\"http_options\":{\"headers\":{\"x-goog-api-client\":\"google-adk/2.16.1 gl-python/3.11.9\",\"user-agent\":\"google-adk/2.16.1 gl-python/3.11.9\"}},\"system_instruction\":\"Always call say_hello to greet the user. Reply with the greeting returned by the tool.\\n\\nYou are an agent. Your internal name is \\\"hello_agent\\\".\",\"tools\":[{\"function_declarations\":[{\"name\":\"say_hello\"}]}]},\"live_connect_config\":{\"input_audio_transcription\":{},\"output_audio_transcription\":{}},\"tools\":[{\"name\":\"say_hello\",\"description\":null,\"parameters\":null,\"type\":\"function\"}]}",
+        "output": "{\"model_version\":\"gemini-3.6-flash\",\"content\":{\"parts\":[{\"text\":\"Hello Langfuse 👋\",\"thought_signature\":\"EoECCv4BAVjVB3uXqWClrbLb56bveqBWIyaNQc3bX1pUZNaYiAeTrZeO_2jlq7JZo9PqhPYLsz6k5oyVbHYO-iAEpWLAidd-ERN2rUrAdngBi7BwbOlxcL9v3hbx2vNMCUMjkrl-j4i986Q531EITWM3YCkt7PJCpO1qrCQE6FPPuFHhs1mlvseNolQJRh1kb56IaxZCgkteXjqXHQ8tuUjthg1OqfcRncrketk40dRMgUT942HmRp78sqNdgq3tQsOE-eLlgUyTagGRLJSq0ZZ4n8fGO7pQtwnPW0AuswDKYKvajGU6OFFvE6ZCQ6AjepmdqQCpo5i3FCga8uzt5HemiCw=\"}],\"role\":\"model\"},\"finish_reason\":\"STOP\",\"usage_metadata\":{\"candidates_token_count\":4,\"prompt_token_count\":155,\"prompt_tokens_details\":[{\"modality\":\"TEXT\",\"token_count\":155}],\"thoughts_token_count\":17,\"total_token_count\":176,\"service_tier\":\"standard\"}}",
+        "metadata": {
+          "example": "named-trace",
+          "scope.version": "1.1.12",
+          "scope.name": "openinference.instrumentation.google_adk",
+          "resourceAttributes.service.name": "unknown_service:python.exe",
+          "resourceAttributes.service.instance.id": "d946128f-c8d5-4d18-8573-b884d466f7d3",
+          "resourceAttributes.telemetry.sdk.version": "1.45.2",
+          "resourceAttributes.telemetry.sdk.name": "opentelemetry",
+          "resourceAttributes.telemetry.sdk.language": "python",
+          "attributes.openinference.span.kind": "LLM",
+          "attributes.llm.model_name": "gemini-3.5-flash",
+          "attributes.llm.provider": "google",
+          "attributes.user.id": "2A202603436",
+          "attributes.session.id": "demo-session-2",
+          "attributes.llm.token_count.completion": 21,
+          "attributes.llm.token_count.completion_details.reasoning": 17,
+          "attributes.llm.token_count.prompt": 155,
+          "attributes.llm.token_count.total": 176,
+          "attributes.output.mime_type": "application/json",
+          "attributes.llm.invocation_parameters": {
+            "http_options": {
+              "headers": {
+                "x-goog-api-client": "google-adk/2.16.1 gl-python/3.11.9",
+                "user-agent": "google-adk/2.16.1 gl-python/3.11.9"
+              }
+            },
+            "system_instruction": "Always call say_hello to greet the user. Reply with the greeting returned by the tool.\n\nYou are an agent. Your internal name is \"hello_agent\".",
+            "tools": [
+              {
+                "function_declarations": [
+                  {
+                    "name": "say_hello"
+                  }
+                ]
+              }
+            ]
+          },
+          "attributes.input.mime_type": "application/json",
+          "attributes.gen_ai.usage.reasoning.output_tokens": 17,
+          "attributes.gen_ai.usage.output_tokens": 21,
+          "attributes.gen_ai.usage.input_tokens": 155,
+          "attributes.gen_ai.response.model": "gemini-3.6-flash",
+          "attributes.gen_ai.response.finish_reasons": [
+            "stop"
+          ],
+          "attributes.gen_ai.provider.name": "gcp.gemini",
+          "attributes.gcp.vertex.agent.invocation_id": "e-6725abf9-2a7e-486b-8aed-fede71d65a2b",
+          "attributes.gcp.vertex.agent.event_id": "150bb934-d2be-43dc-a784-79be18303ece",
+          "attributes.gen_ai.conversation.id": "demo-session-2",
+          "attributes.gen_ai.agent.name": "hello_agent",
+          "attributes.gen_ai.request.model": "gemini-3.5-flash",
+          "attributes.gen_ai.operation.name": "generate_content",
+          "attributes.langfuse.trace.name": "hello-agent-request",
+          "attributes.langfuse.trace.tags": [
+            "google-adk",
+            "cookbook"
+          ]
+        },
+        "model": "gemini-3.6-flash",
+        "internalModelId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+        "modelParameters": {
+          "http_options": "{\"headers\":{\"x-goog-api-client\":\"google-adk/2.16.1 gl-python/3.11.9\",\"user-agent\":\"google-adk/2.16.1 gl-python/3.11.9\"}}",
+          "system_instruction": "Always call say_hello to greet the user. Reply with the greeting returned by the tool.\n\nYou are an agent. Your internal name is \"hello_agent\".",
+          "tools": "[{\"function_declarations\":[{\"name\":\"say_hello\"}]}]"
+        },
+        "usageDetails": {
+          "input": 155,
+          "output": 4,
+          "output_reasoning_tokens": 17,
+          "total": 176
+        },
+        "costDetails": {
+          "input": 0.00011625,
+          "output": 1.5e-05,
+          "output_reasoning_tokens": 6.375e-05,
+          "total": 0.000195
+        },
+        "totalCost": 0.000195,
+        "usagePricingTierName": "Standard",
+        "modelId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+        "inputPrice": "7.5e-7",
+        "outputPrice": "0.00000375",
+        "inputUsage": 155,
+        "outputUsage": 21,
+        "totalUsage": 176,
+        "inputCost": 0.00011625,
+        "outputCost": 7.875e-05,
+        "usagePricingTierId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d_tier_default",
+        "totalPrice": null
+      },
+      {
+        "id": "2c30f7a94299560f",
+        "traceId": "3ff2450dd2021e5c54888fb746f8c966",
+        "startTime": "2026-12-12T13:54:15.556000Z",
+        "endTime": "2026-12-12T13:54:15.558000Z",
+        "projectId": "cmxkgq99v0dcnad0k8whjl9re",
+        "parentObservationId": "dc566342b4909dfb",
+        "type": "TOOL",
+        "isRootObservation": false,
+        "name": "say_hello",
+        "level": "DEFAULT",
+        "statusMessage": "",
+        "version": "",
+        "environment": "default",
+        "bookmarked": false,
+        "public": false,
+        "userId": "2A202603436",
+        "sessionId": "demo-session-2",
+        "output": "{\"id\":\"call_6983579511060265435\",\"name\":\"say_hello\",\"response\":{\"greeting\":\"Hello Langfuse 👋\"}}",
+        "metadata": {
+          "example": "named-trace",
+          "scope.version": "1.1.12",
+          "scope.name": "openinference.instrumentation.google_adk",
+          "resourceAttributes.service.name": "unknown_service:python.exe",
+          "resourceAttributes.service.instance.id": "d946128f-c8d5-4d18-8573-b884d466f7d3",
+          "resourceAttributes.telemetry.sdk.version": "1.45.2",
+          "resourceAttributes.telemetry.sdk.name": "opentelemetry",
+          "resourceAttributes.telemetry.sdk.language": "python",
+          "attributes.openinference.span.kind": "TOOL",
+          "attributes.user.id": "2A202603436",
+          "attributes.session.id": "demo-session-2",
+          "attributes.output.mime_type": "application/json",
+          "attributes.tool.id": "call_6983579511060265435",
+          "attributes.tool.description": "",
+          "attributes.tool.name": "say_hello",
+          "attributes.gcp.vertex.agent.event_id": "5371bbe4-7f38-4df1-99b6-139fa9471c7d",
+          "attributes.gen_ai.tool.call.id": "call_6983579511060265435",
+          "attributes.gen_ai.agent.name": "hello_agent",
+          "attributes.gen_ai.tool.type": "FunctionTool",
+          "attributes.gen_ai.tool.name": "say_hello",
+          "attributes.gen_ai.tool.description": "",
+          "attributes.gen_ai.operation.name": "execute_tool",
+          "attributes.langfuse.trace.name": "hello-agent-request",
+          "attributes.langfuse.trace.tags": [
+            "google-adk",
+            "cookbook"
+          ]
+        },
+        "model": "",
+        "internalModelId": "",
+        "modelParameters": {},
+        "usageDetails": {},
+        "costDetails": {},
+        "inputUsage": 0,
+        "outputUsage": 0,
+        "totalUsage": 0,
+        "input": null,
+        "totalCost": null,
+        "usagePricingTierName": null,
+        "modelId": null,
+        "inputPrice": null,
+        "outputPrice": null,
+        "totalPrice": null,
+        "inputCost": null,
+        "outputCost": null,
+        "usagePricingTierId": null
+      },
+      {
+        "id": "71dc83a6f88c0599",
+        "traceId": "3ff2450dd2021e5c54888fb746f8c966",
+        "startTime": "2026-12-12T13:51:55.655000Z",
+        "endTime": "2026-12-12T13:54:15.563000Z",
+        "projectId": "cmxkgq99v0dcnad0k8whjl9re",
+        "parentObservationId": "dc566342b4909dfb",
+        "type": "GENERATION",
+        "isRootObservation": false,
+        "name": "call_llm",
+        "level": "DEFAULT",
+        "statusMessage": "",
+        "version": "",
+        "environment": "default",
+        "bookmarked": false,
+        "public": false,
+        "userId": "2A202603436",
+        "sessionId": "demo-session-2",
+        "input": "{\"model\":\"gemini-3.5-flash\",\"contents\":[{\"parts\":[{\"text\":\"hi\"}],\"role\":\"user\"}],\"config\":{\"http_options\":{\"headers\":{\"x-goog-api-client\":\"google-adk/2.16.1 gl-python/3.11.9\",\"user-agent\":\"google-adk/2.16.1 gl-python/3.11.9\"}},\"system_instruction\":\"Always call say_hello to greet the user. Reply with the greeting returned by the tool.\\n\\nYou are an agent. Your internal name is \\\"hello_agent\\\".\",\"tools\":[{\"function_declarations\":[{\"name\":\"say_hello\"}]}]},\"live_connect_config\":{\"input_audio_transcription\":{},\"output_audio_transcription\":{}},\"tools\":[{\"name\":\"say_hello\",\"description\":null,\"parameters\":null,\"type\":\"function\"}]}",
+        "output": "{\"model_version\":\"gemini-3.6-flash\",\"content\":{\"parts\":[{\"function_call\":{\"id\":\"call_6983579511060265435\",\"args\":{},\"name\":\"say_hello\"},\"thought_signature\":\"Eu0DCuoDAVjVB3sy28q9R09rsYF5yfbLsOIJs35ManCD3mVrQFvukZME_fff3A6zhS7_fJnyqU34h_HZ_IJui5qOIlmXYURjLPdsXTq_eKbeLtLkyNwV_frlMTaBZdUJn1f1b3DZb-IDP8xLAzIdZAhKQZjeNf0bKYPkVA8HWiSqaZcpzZiu6MXngakkQggAHbOrtrwOn2OXyWmCZIIl_00lKgTM6jfu-pNGj7ZGdQhFTTO4UgkQ8kauriJvqHma2PwDX78LvzWBTzJLqIZ4tSy8_UVjbLLxhJmGvwnuO2TR8njsOWPzVdnX2k1q6bJIwMFzfh_C4FF_2DLFML1bZTOL5R8YABJf_smJSHz9SBSjCdQA-oh4tjYXdBQzF1_Y5Ld4C8LowNsaXXSrvUdvUNcVQjuo99hE94YOkL1YDlyPa1i_8i14D8BWO9OPT4gAZy9iQ1C8dvjsr2RO91h8L9N4ZnMmblK59KlYQAWkTbt92Pm9yfrUq0M5jS2OCXugXA0-JuAA__tPRvHYE-_pDz-_NvCNB6A2enVBtz9LQq7oJ43BpLIwMU9O_e6LpUFIEE36CH2wfimIiFB5Smz9BtfxCZnNIxUzYlCReeR_P1_tLVPoESgQqwWxXXtOFuvRH8GUQcchClLmVw6PiK49Tg==\"}],\"role\":\"model\"},\"finish_reason\":\"STOP\",\"usage_metadata\":{\"candidates_token_count\":10,\"prompt_token_count\":45,\"prompt_tokens_details\":[{\"modality\":\"TEXT\",\"token_count\":45}],\"thoughts_token_count\":83,\"total_token_count\":138,\"service_tier\":\"standard\"}}",
+        "metadata": {
+          "example": "named-trace",
+          "scope.version": "1.1.12",
+          "scope.name": "openinference.instrumentation.google_adk",
+          "resourceAttributes.service.name": "unknown_service:python.exe",
+          "resourceAttributes.service.instance.id": "d946128f-c8d5-4d18-8573-b884d466f7d3",
+          "resourceAttributes.telemetry.sdk.version": "1.45.2",
+          "resourceAttributes.telemetry.sdk.name": "opentelemetry",
+          "resourceAttributes.telemetry.sdk.language": "python",
+          "attributes.openinference.span.kind": "LLM",
+          "attributes.llm.model_name": "gemini-3.5-flash",
+          "attributes.llm.provider": "google",
+          "attributes.user.id": "2A202603436",
+          "attributes.session.id": "demo-session-2",
+          "attributes.llm.token_count.completion": 93,
+          "attributes.llm.token_count.completion_details.reasoning": 83,
+          "attributes.llm.token_count.prompt": 45,
+          "attributes.llm.token_count.total": 138,
+          "attributes.output.mime_type": "application/json",
+          "attributes.llm.invocation_parameters": {
+            "http_options": {
+              "headers": {
+                "x-goog-api-client": "google-adk/2.16.1 gl-python/3.11.9",
+                "user-agent": "google-adk/2.16.1 gl-python/3.11.9"
+              }
+            },
+            "system_instruction": "Always call say_hello to greet the user. Reply with the greeting returned by the tool.\n\nYou are an agent. Your internal name is \"hello_agent\".",
+            "tools": [
+              {
+                "function_declarations": [
+                  {
+                    "name": "say_hello"
+                  }
+                ]
+              }
+            ]
+          },
+          "attributes.input.mime_type": "application/json",
+          "attributes.gen_ai.usage.reasoning.output_tokens": 83,
+          "attributes.gen_ai.usage.output_tokens": 93,
+          "attributes.gen_ai.usage.input_tokens": 45,
+          "attributes.gen_ai.response.model": "gemini-3.6-flash",
+          "attributes.gen_ai.response.finish_reasons": [
+            "stop"
+          ],
+          "attributes.gen_ai.provider.name": "gcp.gemini",
+          "attributes.gcp.vertex.agent.invocation_id": "e-6725abf9-2a7e-486b-8aed-fede71d65a2b",
+          "attributes.gcp.vertex.agent.event_id": "6a193e79-11c3-42ed-bd49-23f620b600a9",
+          "attributes.gen_ai.conversation.id": "demo-session-2",
+          "attributes.gen_ai.agent.name": "hello_agent",
+          "attributes.gen_ai.request.model": "gemini-3.5-flash",
+          "attributes.gen_ai.operation.name": "generate_content",
+          "attributes.langfuse.trace.name": "hello-agent-request",
+          "attributes.langfuse.trace.tags": [
+            "google-adk",
+            "cookbook"
+          ]
+        },
+        "model": "gemini-3.6-flash",
+        "internalModelId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+        "modelParameters": {
+          "http_options": "{\"headers\":{\"x-goog-api-client\":\"google-adk/2.16.1 gl-python/3.11.9\",\"user-agent\":\"google-adk/2.16.1 gl-python/3.11.9\"}}",
+          "system_instruction": "Always call say_hello to greet the user. Reply with the greeting returned by the tool.\n\nYou are an agent. Your internal name is \"hello_agent\".",
+          "tools": "[{\"function_declarations\":[{\"name\":\"say_hello\"}]}]"
+        },
+        "usageDetails": {
+          "input": 45,
+          "output": 10,
+          "output_reasoning_tokens": 83,
+          "total": 138
+        },
+        "costDetails": {
+          "input": 3.375e-05,
+          "output": 3.75e-05,
+          "output_reasoning_tokens": 0.00031125,
+          "total": 0.0003825
+        },
+        "totalCost": 0.0003825,
+        "usagePricingTierName": "Standard",
+        "modelId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+        "inputPrice": "7.5e-7",
+        "outputPrice": "0.00000375",
+        "inputUsage": 45,
+        "outputUsage": 93,
+        "totalUsage": 138,
+        "inputCost": 3.375e-05,
+        "outputCost": 0.00034875,
+        "usagePricingTierId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d_tier_default",
+        "totalPrice": null
+      },
+      {
+        "id": "dc566342b4909dfb",
+        "traceId": "3ff2450dd2021e5c54888fb746f8c966",
+        "startTime": "2026-12-12T13:51:55.651000Z",
+        "endTime": "2026-12-12T13:54:18.591000Z",
+        "projectId": "cmxkgq99v0dcnad0k8whjl9re",
+        "parentObservationId": "f63a74c98337f730",
+        "type": "AGENT",
+        "isRootObservation": false,
+        "name": "agent_run [hello_agent]",
+        "level": "DEFAULT",
+        "statusMessage": "",
+        "version": "",
+        "environment": "default",
+        "bookmarked": false,
+        "public": false,
+        "userId": "2A202603436",
+        "sessionId": "demo-session-2",
+        "output": "{\"model_version\":\"gemini-3.6-flash\",\"content\":{\"parts\":[{\"text\":\"Hello Langfuse 👋\",\"thought_signature\":\"EoECCv4BAVjVB3uXqWClrbLb56bveqBWIyaNQc3bX1pUZNaYiAeTrZeO_2jlq7JZo9PqhPYLsz6k5oyVbHYO-iAEpWLAidd-ERN2rUrAdngBi7BwbOlxcL9v3hbx2vNMCUMjkrl-j4i986Q531EITWM3YCkt7PJCpO1qrCQE6FPPuFHhs1mlvseNolQJRh1kb56IaxZCgkteXjqXHQ8tuUjthg1OqfcRncrketk40dRMgUT942HmRp78sqNdgq3tQsOE-eLlgUyTagGRLJSq0ZZ4n8fGO7pQtwnPW0AuswDKYKvajGU6OFFvE6ZCQ6AjepmdqQCpo5i3FCga8uzt5HemiCw=\"}],\"role\":\"model\"},\"finish_reason\":\"STOP\",\"usage_metadata\":{\"candidates_token_count\":4,\"prompt_token_count\":155,\"prompt_tokens_details\":[{\"modality\":\"TEXT\",\"token_count\":155}],\"thoughts_token_count\":17,\"total_token_count\":176,\"service_tier\":\"standard\"},\"id\":\"150bb934-d2be-43dc-a784-79be18303ece\",\"invocation_id\":\"e-6725abf9-2a7e-486b-8aed-fede71d65a2b\",\"author\":\"hello_agent\",\"actions\":{\"state_delta\":{},\"artifact_delta\":{},\"requested_auth_configs\":{},\"requested_tool_confirmations\":{}},\"node_info\":{\"path\":\"\"},\"timestamp\":1797083658.5861833}",
+        "metadata": {
+          "example": "named-trace",
+          "scope.version": "1.1.12",
+          "scope.name": "openinference.instrumentation.google_adk",
+          "resourceAttributes.service.name": "unknown_service:python.exe",
+          "resourceAttributes.service.instance.id": "d946128f-c8d5-4d18-8573-b884d466f7d3",
+          "resourceAttributes.telemetry.sdk.version": "1.45.2",
+          "resourceAttributes.telemetry.sdk.name": "opentelemetry",
+          "resourceAttributes.telemetry.sdk.language": "python",
+          "attributes.openinference.span.kind": "AGENT",
+          "attributes.user.id": "2A202603436",
+          "attributes.session.id": "demo-session-2",
+          "attributes.output.mime_type": "application/json",
+          "attributes.agent.name": "hello_agent",
+          "attributes.langfuse.trace.name": "hello-agent-request",
+          "attributes.langfuse.trace.tags": [
+            "google-adk",
+            "cookbook"
+          ]
+        },
+        "model": "",
+        "internalModelId": "",
+        "modelParameters": {},
+        "usageDetails": {},
+        "costDetails": {},
+        "inputUsage": 0,
+        "outputUsage": 0,
+        "totalUsage": 0,
+        "input": null,
+        "totalCost": null,
+        "usagePricingTierName": null,
+        "modelId": null,
+        "inputPrice": null,
+        "outputPrice": null,
+        "totalPrice": null,
+        "inputCost": null,
+        "outputCost": null,
+        "usagePricingTierId": null
+      },
+      {
+        "id": "f63a74c98337f730",
+        "traceId": "3ff2450dd2021e5c54888fb746f8c966",
+        "startTime": "2026-12-12T13:51:55.644000Z",
+        "endTime": "2026-12-12T13:54:18.592000Z",
+        "projectId": "cmxkgq99v0dcnad0k8whjl9re",
+        "type": "CHAIN",
+        "isRootObservation": true,
+        "name": "invocation [hello_app]",
+        "level": "DEFAULT",
+        "statusMessage": "",
+        "version": "",
+        "environment": "default",
+        "bookmarked": false,
+        "public": false,
+        "userId": "2A202603436",
+        "sessionId": "demo-session-2",
+        "input": "{\"user_id\": \"2A202603436\", \"session_id\": \"demo-session-2\", \"invocation_id\": null, \"new_message\": {\"parts\": [{\"text\": \"hi\"}], \"role\": \"user\"}, \"state_delta\": null, \"run_config\": null, \"yield_user_message\": false, \"abort_signal\": null}",
+        "output": "{\"model_version\":\"gemini-3.6-flash\",\"content\":{\"parts\":[{\"text\":\"Hello Langfuse 👋\",\"thought_signature\":\"EoECCv4BAVjVB3uXqWClrbLb56bveqBWIyaNQc3bX1pUZNaYiAeTrZeO_2jlq7JZo9PqhPYLsz6k5oyVbHYO-iAEpWLAidd-ERN2rUrAdngBi7BwbOlxcL9v3hbx2vNMCUMjkrl-j4i986Q531EITWM3YCkt7PJCpO1qrCQE6FPPuFHhs1mlvseNolQJRh1kb56IaxZCgkteXjqXHQ8tuUjthg1OqfcRncrketk40dRMgUT942HmRp78sqNdgq3tQsOE-eLlgUyTagGRLJSq0ZZ4n8fGO7pQtwnPW0AuswDKYKvajGU6OFFvE6ZCQ6AjepmdqQCpo5i3FCga8uzt5HemiCw=\"}],\"role\":\"model\"},\"finish_reason\":\"STOP\",\"usage_metadata\":{\"candidates_token_count\":4,\"prompt_token_count\":155,\"prompt_tokens_details\":[{\"modality\":\"TEXT\",\"token_count\":155}],\"thoughts_token_count\":17,\"total_token_count\":176,\"service_tier\":\"standard\"},\"id\":\"150bb934-d2be-43dc-a784-79be18303ece\",\"invocation_id\":\"e-6725abf9-2a7e-486b-8aed-fede71d65a2b\",\"author\":\"hello_agent\",\"actions\":{\"state_delta\":{},\"artifact_delta\":{},\"requested_auth_configs\":{},\"requested_tool_confirmations\":{}},\"node_info\":{\"path\":\"hello_agent@1\"},\"timestamp\":1797083658.5861833}",
+        "metadata": {
+          "example": "named-trace",
+          "scope.version": "1.1.12",
+          "scope.name": "openinference.instrumentation.google_adk",
+          "resourceAttributes.service.name": "unknown_service:python.exe",
+          "resourceAttributes.service.instance.id": "d946128f-c8d5-4d18-8573-b884d466f7d3",
+          "resourceAttributes.telemetry.sdk.version": "1.45.2",
+          "resourceAttributes.telemetry.sdk.name": "opentelemetry",
+          "resourceAttributes.telemetry.sdk.language": "python",
+          "attributes.openinference.span.kind": "CHAIN",
+          "attributes.session.id": "demo-session-2",
+          "attributes.user.id": "2A202603436",
+          "attributes.output.mime_type": "application/json",
+          "attributes.input.mime_type": "application/json",
+          "attributes.langfuse.internal.is_app_root": true,
+          "attributes.langfuse.trace.name": "hello-agent-request",
+          "attributes.langfuse.trace.tags": [
+            "google-adk",
+            "cookbook"
+          ]
+        },
+        "model": "",
+        "internalModelId": "",
+        "modelParameters": {},
+        "usageDetails": {},
+        "costDetails": {},
+        "inputUsage": 0,
+        "outputUsage": 0,
+        "totalUsage": 0,
+        "parentObservationId": null,
+        "totalCost": null,
+        "usagePricingTierName": null,
+        "modelId": null,
+        "inputPrice": null,
+        "outputPrice": null,
+        "totalPrice": null,
+        "inputCost": null,
+        "outputCost": null,
+        "usagePricingTierId": null
+      }
+    ],
+    "meta": {}
+  },
+  "scores": {
+    "data": [],
+    "meta": {
+      "limit": 100
+    }
+  }
+}

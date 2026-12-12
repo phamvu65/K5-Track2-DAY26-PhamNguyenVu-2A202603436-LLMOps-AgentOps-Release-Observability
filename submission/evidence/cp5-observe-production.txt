@@ -1,0 +1,3 @@
+v3-hotfix.yaml [sha256:9e6dfa3399101c77] dataset ds-33c47b101e
+  n=20 (chấm 20, coverage 100.0%) | score 68.3% [cat 80.0%, pri 65.0%, esc 60.0%] | json_valid 100.0% | tool_err 0.0% | p95 1113 ms | cost/item $0.000079
+  report: submission\reports\cp5-production-after-override.json

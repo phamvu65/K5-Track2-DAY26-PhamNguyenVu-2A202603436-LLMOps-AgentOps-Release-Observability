@@ -1,0 +1,2 @@
+Đã rollback: production -> v2 (release rel-e3801dc002)
+Wall-clock seconds including Python startup and Langfuse mirror: 3.7293606

@@ -1,0 +1,3 @@
+v1-temp.yaml [sha256:18b58de1b60f11cc] dataset ds-33c47b101e
+  n=20 (chấm 20, coverage 100.0%) | score 48.3% [cat 75.0%, pri 25.0%, esc 45.0%] | json_valid 100.0% | tool_err 0.0% | p95 1074 ms | cost/item $0.000064
+  report: submission\reports\cp3-temperature.json

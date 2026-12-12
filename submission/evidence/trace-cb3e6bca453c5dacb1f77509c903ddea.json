@@ -1,0 +1,159 @@
+{
+  "project_id": "cmxkgq99v0dcnad0k8whjl9re",
+  "trace_id": "cb3e6bca453c5dacb1f77509c903ddea",
+  "observations": {
+    "data": [
+      {
+        "id": "53a5d87091f50f0c",
+        "traceId": "cb3e6bca453c5dacb1f77509c903ddea",
+        "startTime": "2026-12-12T13:51:57.213000Z",
+        "endTime": "2026-12-12T13:51:57.213000Z",
+        "projectId": "cmxkgq99v0dcnad0k8whjl9re",
+        "parentObservationId": "0b242ebf19e2451e",
+        "type": "TOOL",
+        "isRootObservation": false,
+        "name": "lookup_order",
+        "level": "DEFAULT",
+        "statusMessage": "",
+        "version": "v1-417e8368",
+        "environment": "default",
+        "bookmarked": false,
+        "public": false,
+        "userId": "2A202603436",
+        "sessionId": "eval-main-474b8a66",
+        "input": "{\"order_id\": \"LX776116\"}",
+        "output": "{\"status\": \"ok\"}",
+        "metadata": {
+          "dataset_version": "ds-33c47b101e",
+          "student_id": "2A202603436",
+          "run_label": "eval-main",
+          "run_id": "eval-main-474b8a66",
+          "bundle_name": "logix-ops-triage",
+          "bundle_digest": "sha256:417e8368e80dc27a",
+          "scope.attributes.public_key": "cmxkgq99v0dcnad0k8whjl9re",
+          "scope.version": "4.18.0",
+          "scope.name": "langfuse-sdk",
+          "resourceAttributes.service.name": "unknown_service:python.exe",
+          "resourceAttributes.service.instance.id": "75b04532-92bf-46b5-b257-47145ab536e0",
+          "resourceAttributes.telemetry.sdk.version": "1.45.2",
+          "resourceAttributes.telemetry.sdk.name": "opentelemetry",
+          "resourceAttributes.telemetry.sdk.language": "python"
+        },
+        "model": "",
+        "internalModelId": "",
+        "modelParameters": {},
+        "usageDetails": {},
+        "costDetails": {},
+        "inputUsage": 0,
+        "outputUsage": 0,
+        "totalUsage": 0,
+        "totalCost": null,
+        "usagePricingTierName": null,
+        "modelId": null,
+        "inputPrice": null,
+        "outputPrice": null,
+        "totalPrice": null,
+        "inputCost": null,
+        "outputCost": null,
+        "usagePricingTierId": null
+      },
+      {
+        "id": "0b242ebf19e2451e",
+        "traceId": "cb3e6bca453c5dacb1f77509c903ddea",
+        "startTime": "2026-12-12T13:51:57.212000Z",
+        "endTime": "2026-12-12T13:51:57.213000Z",
+        "projectId": "cmxkgq99v0dcnad0k8whjl9re",
+        "type": "GENERATION",
+        "isRootObservation": true,
+        "name": "triage",
+        "level": "DEFAULT",
+        "statusMessage": "",
+        "version": "v1-417e8368",
+        "environment": "default",
+        "bookmarked": false,
+        "public": false,
+        "userId": "2A202603436",
+        "sessionId": "eval-main-474b8a66",
+        "input": "{\"ticket_id\": \"T005\", \"ticket\": \"T\\u00f4i ch\\u1edd \\u0111\\u01a1n LX776116 (t\\u1ee7 l\\u1ea1nh mini) \\u0111\\u00e3 qu\\u00e1 h\\u1ea1n 5 ng\\u00e0y, tra c\\u1ee9u th\\u00ec v\\u1eabn '\\u0111ang v\\u1eadn chuy\\u1ec3n' \\u1edf kho C\\u1ea7n Th\\u01a1.\"}",
+        "output": "{\"category\": \"giao_tre\", \"priority\": \"P3\", \"escalate\": false, \"summary\": \"[giao_tre/P3] Tôi chờ đơn LX776116 (tủ lạnh mini) đã quá hạn 5 ngày, tra cứu thì vẫn\"}",
+        "metadata": {
+          "dataset_version": "ds-33c47b101e",
+          "student_id": "2A202603436",
+          "run_label": "eval-main",
+          "run_id": "eval-main-474b8a66",
+          "bundle_name": "logix-ops-triage",
+          "bundle_digest": "sha256:417e8368e80dc27a",
+          "finish_reason": "stop",
+          "latency_ms_simulated": 1088.5,
+          "scope.attributes.public_key": "cmxkgq99v0dcnad0k8whjl9re",
+          "scope.version": "4.18.0",
+          "scope.name": "langfuse-sdk",
+          "resourceAttributes.service.name": "unknown_service:python.exe",
+          "resourceAttributes.service.instance.id": "75b04532-92bf-46b5-b257-47145ab536e0",
+          "resourceAttributes.telemetry.sdk.version": "1.45.2",
+          "resourceAttributes.telemetry.sdk.name": "opentelemetry",
+          "resourceAttributes.telemetry.sdk.language": "python"
+        },
+        "model": "logix-mini",
+        "internalModelId": "",
+        "modelParameters": {
+          "temperature": "0.2",
+          "max_tokens": "256"
+        },
+        "usageDetails": {
+          "input": 185,
+          "output": 61,
+          "total": 246
+        },
+        "costDetails": {
+          "total": 6.4349999e-05
+        },
+        "totalCost": 6.4349999e-05,
+        "inputUsage": 185,
+        "outputUsage": 61,
+        "totalUsage": 246,
+        "parentObservationId": null,
+        "usagePricingTierName": null,
+        "modelId": null,
+        "inputPrice": null,
+        "outputPrice": null,
+        "totalPrice": null,
+        "inputCost": null,
+        "outputCost": null,
+        "usagePricingTierId": null
+      }
+    ],
+    "meta": {}
+  },
+  "scores": {
+    "data": [
+      {
+        "dataType": "NUMERIC",
+        "value": 0.6666666666666666,
+        "id": "de0c0c2fdb89d647",
+        "projectId": "cmxkgq99v0dcnad0k8whjl9re",
+        "name": "field_accuracy",
+        "source": "API",
+        "timestamp": "2026-12-12T13:51:57.214000Z",
+        "environment": "default",
+        "createdAt": "2026-12-12T13:51:57Z",
+        "updatedAt": "2026-12-12T13:51:56.670000Z"
+      },
+      {
+        "dataType": "NUMERIC",
+        "value": 1.0,
+        "id": "8b2c57b0c7db4a01",
+        "projectId": "cmxkgq99v0dcnad0k8whjl9re",
+        "name": "json_valid",
+        "source": "API",
+        "timestamp": "2026-12-12T13:51:57.213000Z",
+        "environment": "default",
+        "createdAt": "2026-12-12T13:51:57Z",
+        "updatedAt": "2026-12-12T13:51:56.662000Z"
+      }
+    ],
+    "meta": {
+      "limit": 100
+    }
+  }
+}

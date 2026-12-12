@@ -1,0 +1,12 @@
+baseline : n=20 (chấm 20, coverage 100.0%) | score 70.0% [cat 95.0%, pri 55.0%, esc 60.0%] | json_valid 100.0% | tool_err 0.0% | p95 1074 ms | cost/item $0.000064
+candidate: n=20 (chấm 20, coverage 100.0%) | score 96.7% [cat 100.0%, pri 90.0%, esc 100.0%] | json_valid 100.0% | tool_err 0.0% | p95 1113 ms | cost/item $0.000079
+
+GATE (gate-v1): PASS
+  [OK ] json_valid_rate          1.0000 >= 0.95
+  [OK ] tool_error_rate          0.0000 <= 0.05
+  [OK ] score_drop              -0.2667 <= 0.02
+  [OK ] p95_latency_ratio        1.0365 <= 1.3
+  [OK ] cost_ratio               1.2344 <= 2.0
+
+=> PROMOTED | release rel-f565fc2153 | candidate v2 | production hiện tại: v2
+   evidence: {'baseline': 'submission/reports/rel-f565fc2153-baseline.json', 'candidate': 'submission/reports/rel-f565fc2153-candidate.json', 'gate': 'submission/reports/rel-f565fc2153-gate.json'}

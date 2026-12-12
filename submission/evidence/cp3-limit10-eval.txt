@@ -1,0 +1,3 @@
+v1.yaml [sha256:417e8368e80dc27a] dataset ds-33c47b101e
+  n=10 (chấm 10, coverage 100.0%) | score 56.7% [cat 90.0%, pri 30.0%, esc 50.0%] | json_valid 100.0% | tool_err 0.0% | p95 1088 ms | cost/item $0.000063
+  report: submission\reports\cp3-v1-limit10.json

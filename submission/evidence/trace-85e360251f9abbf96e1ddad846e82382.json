@@ -1,0 +1,105 @@
+{
+  "project_id": "cmxkgq99v0dcnad0k8whjl9re",
+  "trace_id": "85e360251f9abbf96e1ddad846e82382",
+  "observations": {
+    "data": [
+      {
+        "id": "c8f66bc671508434",
+        "traceId": "85e360251f9abbf96e1ddad846e82382",
+        "startTime": "2026-12-12T13:56:13.282000Z",
+        "endTime": "2026-12-12T13:56:13.282000Z",
+        "projectId": "cmxkgq99v0dcnad0k8whjl9re",
+        "type": "GENERATION",
+        "isRootObservation": true,
+        "name": "triage",
+        "level": "DEFAULT",
+        "statusMessage": "",
+        "version": "v2-e917a319",
+        "environment": "default",
+        "bookmarked": false,
+        "public": false,
+        "userId": "2A202603436",
+        "sessionId": "eval-main-52cea6d9",
+        "input": "{\"ticket_id\": \"T014\", \"ticket\": \"T\\u00f4i \\u0111\\u00e3 h\\u1ee7y \\u0111\\u01a1n LX951340 t\\u1eeb tu\\u1ea7n tr\\u01b0\\u1edbc nh\\u01b0ng ch\\u01b0a \\u0111\\u01b0\\u1ee3c ho\\u00e0n 1.200.000 \\u0111\\u1ed3ng. T\\u00f4i l\\u00e0 kh\\u00e1ch h\\u00e0ng doanh nghi\\u1ec7p h\\u1ea1ng VIP.\"}",
+        "output": "{\"category\": \"hoan_tien\", \"priority\": \"P2\", \"escalate\": false, \"summary\": \"[hoan_tien/P2] Tôi đã hủy đơn LX951340 từ tuần trước nhưng chưa được hoàn 1.200.000 đ\"}",
+        "metadata": {
+          "dataset_version": "ds-33c47b101e",
+          "student_id": "2A202603436",
+          "run_label": "eval-main",
+          "run_id": "eval-main-52cea6d9",
+          "bundle_name": "logix-ops-triage",
+          "bundle_digest": "sha256:e917a31982a1d44d",
+          "finish_reason": "stop",
+          "latency_ms_simulated": 891.8,
+          "scope.attributes.public_key": "cmxkgq99v0dcnad0k8whjl9re",
+          "scope.version": "4.18.0",
+          "scope.name": "langfuse-sdk",
+          "resourceAttributes.service.name": "unknown_service:python.exe",
+          "resourceAttributes.service.instance.id": "b8791a9c-6c38-441a-b578-1be0c5503960",
+          "resourceAttributes.telemetry.sdk.version": "1.45.2",
+          "resourceAttributes.telemetry.sdk.name": "opentelemetry",
+          "resourceAttributes.telemetry.sdk.language": "python"
+        },
+        "model": "logix-mini",
+        "internalModelId": "",
+        "modelParameters": {
+          "temperature": "0.2",
+          "max_tokens": "256"
+        },
+        "usageDetails": {
+          "input": 287,
+          "output": 62,
+          "total": 349
+        },
+        "costDetails": {
+          "total": 8.025e-05
+        },
+        "totalCost": 8.025e-05,
+        "inputUsage": 287,
+        "outputUsage": 62,
+        "totalUsage": 349,
+        "parentObservationId": null,
+        "usagePricingTierName": null,
+        "modelId": null,
+        "inputPrice": null,
+        "outputPrice": null,
+        "totalPrice": null,
+        "inputCost": null,
+        "outputCost": null,
+        "usagePricingTierId": null
+      }
+    ],
+    "meta": {}
+  },
+  "scores": {
+    "data": [
+      {
+        "dataType": "NUMERIC",
+        "value": 1.0,
+        "id": "e5af8e1bbb67f84b",
+        "projectId": "cmxkgq99v0dcnad0k8whjl9re",
+        "name": "field_accuracy",
+        "source": "API",
+        "timestamp": "2026-12-12T13:56:13.282000Z",
+        "environment": "default",
+        "createdAt": "2026-12-12T13:56:13Z",
+        "updatedAt": "2026-12-12T13:56:12.727000Z"
+      },
+      {
+        "dataType": "NUMERIC",
+        "value": 1.0,
+        "id": "3d1caae87bb7d52a",
+        "projectId": "cmxkgq99v0dcnad0k8whjl9re",
+        "name": "json_valid",
+        "source": "API",
+        "timestamp": "2026-12-12T13:56:13.282000Z",
+        "environment": "default",
+        "createdAt": "2026-12-12T13:56:13Z",
+        "updatedAt": "2026-12-12T13:56:12.686000Z"
+      }
+    ],
+    "meta": {
+      "limit": 100
+    }
+  }
+}
